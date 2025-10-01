@@ -36,5 +36,3 @@ Artigos de reflexão sobre autoconhecimento, aprendizado contínuo e o impacto d
 | **Meu Crescimento Exponencial: 6 Semanas de Campus Expert e o Maior Aprendizado da Minha Carreira Tech** | As **lições de maior impacto** e o desenvolvimento de habilidades comportamentais através do programa Campus Expert. | [Acessar na DIO](https://web.dio.me/articles/meu-crescimento-exponencial-6-semanas-de-campus-expert-e-o-maior-aprendizado-da-minha-carreira-tech-aa2af9581420?back=/articles) |
 
 ---
-
-Se precisar de qualquer ajuste nas descrições ou quiser adicionar mais alguma seção no futuro, me avise!
